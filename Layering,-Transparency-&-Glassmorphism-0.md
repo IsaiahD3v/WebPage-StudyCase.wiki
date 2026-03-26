@@ -1,16 +1,16 @@
 
 
-## The Global Glow Orb
+# The Global Glow Orb
 
 **A floating cursor orb serves as a dynamic lighting source:**
 
 Opacity & Blending: It operates at an opacity of 80% (80% visibility) but employs the mix-blend-screen blend mode. This blend mode causes the orb to lighten the pixels behind it, mimicking a literal flashlight rather than a painted circle.
 
-# Gradients: 
+## Gradients: 
 
 It utilizes a radial gradient originating at rgba(59, 130, 246, 0.4) (40% opaque blue) at the center, gradually fading to 10% opacity at 30% of its radius, and achieving absolute transparency at 60%.
 
-# Testimonial Glassmorphism Cards
+## Testimonial Glassmorphism Cards
 
 **HTML**
 
