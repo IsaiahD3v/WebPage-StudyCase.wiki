@@ -3,7 +3,7 @@
 
 Chosen for simple fast development and deployment
 
-## Styling Engine:
+# Styling Engine:
 **Tailwind CSS** 
 
 Utility-first styling, arbitrary value injection, and complex backdrop filters Dependency of Svelte 5 (?)
