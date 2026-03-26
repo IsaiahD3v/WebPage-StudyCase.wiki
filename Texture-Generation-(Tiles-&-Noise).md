@@ -1,4 +1,4 @@
-
+# Texture Generation (Tiles & Noise)
 
 To prevent the deep blue backgrounds (#06114F, #081663) from appearing flat, the project generates intricate overlays using pure CSS and base64 SVGs.
 The Global Grain (.bg-noise-grain) is a fixed element across the entire app, set to an opacity of [0.03] and blended with overlay. It utilizes an inline data-URI SVG containing <feTurbulence type=‘fractalNoise’ baseFrequency=‘0.65’ numOctaves=‘3’ />.
