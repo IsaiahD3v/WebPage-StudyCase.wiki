@@ -1,4 +1,4 @@
-# Framework: 
+## Framework: 
 **Svelte 5**
 
 Chosen for simple fast development and deployment
