@@ -6,7 +6,7 @@
 
 ** Start the server: `npm run dev`**
 
-  _ do it inside praxium directory_
+  _do it inside praxium directory_
 
 **Click the port forwarding link to view the live site.**
 
